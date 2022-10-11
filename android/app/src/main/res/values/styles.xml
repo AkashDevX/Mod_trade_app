@@ -1,0 +1,50 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:textColor">#000000</item>
+        <item name="android:spinnerItemStyle">@style/SpinnerItem</item>
+        <item name="android:spinnerDropDownItemStyle">@style/SpinnerDropDownItem</item>
+        <item name="android:datePickerDialogTheme">@style/DialogDatePicker.Theme</item>
+         <item name="android:timePickerDialogTheme">@style/Dialog.Theme</item>
+    </style>
+
+    <!-- <style name="DialogTimePicker.Theme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">#e39505</item>
+        <item name="android:textColor">#696969</item>
+        <item name="android:textColorPrimary">#696969</item>
+    </style> -->
+
+    <style name="DialogDatePicker.Theme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">#e39505</item>
+        <item name="android:textColor">#696969</item>
+        <item name="android:textColorPrimary">#696969</item>
+    </style>
+
+    <style name="Dialog.Theme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="colorAccent">#e39505</item>
+        <item name="android:textColor">#696969</item>
+        <item name="android:textColorPrimary">#696969</item>
+    </style>
+
+    <style name="SpinnerItem">
+        <item name="android:textColor">#696969</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">10dp</item>
+        <!-- <item name="android:textAlignment">center</item> -->
+        <!-- <item name="android:gravity">center</item> -->
+        <!-- <item name="android:textAlignment">4</item> -->
+        <!-- <item name="android:background">#993399</item> -->
+    </style>
+    <style name="SpinnerDropDownItem">
+        <item name="android:textColor">#696969</item>
+        <item name="android:gravity">center_vertical</item>
+         <item name="android:paddingLeft">10dp</item>
+        <!-- <item name="android:textAlignment">center</item> -->
+        <!-- <item name="android:gravity">center</item> -->
+        <!-- <item name="android:textAlignment">4</item> -->
+        <!-- <item name="android:background">#ffb254</item> -->
+    </style>
+
+</resources>
