@@ -1,29 +1,37 @@
-# README #
+# Mod Trade App
 
-This README would normally document whatever steps are necessary to get your application up and running.
+A mobile application built with React Native to support farmers in trading and managing agricultural resources. The app allows farmers to buy fertilizers, purchase animals, and even arrange breeding for their cattle with other farmers.
 
-### What is this repository for? ###
+## Tech Stack
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+- React Native  
+- Laravel (Backend API)  
+- SQL (Database)
 
-### How do I get set up? ###
+## Features
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+- Browse and purchase fertilizers and livestock  
+- Post and manage animal listings  
+- Connect with other farmers for cattle breeding  
+- Secure authentication and user management  
+- Laravel API for seamless backend integration  
+- Mobile-friendly UI with easy navigation
 
-### Contribution guidelines ###
+## Getting Started
 
-* Writing tests
-* Code review
-* Other guidelines
+### Frontend (React Native)
 
-### Who do I talk to? ###
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/Mod_trade_app.git
+   cd Mod_trade_app
 
-* Repo owner or admin
-* Other community or team contact
+    Install dependencies:
+
+npm install
+
+Run the app:
+
+npx react-native run-android
+# or
+npx react-native run-ios
